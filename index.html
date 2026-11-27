@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A. Archana Devi's personal portfolio website">
+  <title>A. Archana Devi | Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar container">
+      <a href="#home" class="logo">Archana<span>.</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">☀</button>
+        <button id="menuToggle" class="menu-btn" aria-label="Toggle navigation">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero container">
+      <div class="hero-content reveal">
+        <p class="welcome">HELLO, WELCOME TO MY PORTFOLIO</p>
+        <h1>I'm <span>A. Archana Devi</span></h1>
+        <h2>I'm a <span id="typing"></span></h2>
+        <p class="hero-description">
+          A passionate student interested in technology, creativity,
+          and learning new skills. Welcome to my personal portfolio!
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary-btn">View My Work</a>
+          <a href="#contact" class="btn secondary-btn">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-image reveal">
+        <div class="image-circle">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600"
+               alt="Portfolio profile placeholder">
+        </div>
+        <div class="floating-card">✨ Student & Learner</div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section container">
+      <div class="section-heading reveal">
+        <p>GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+      </div>
+
+      <div class="about-content reveal">
+        <div class="about-text">
+          <h3>Hello! I'm A. Archana Devi</h3>
+          <p>
+            I am a college student who enjoys learning about technology
+            and developing creative solutions. I am interested in web
+            development, programming, and exploring new technologies.
+          </p>
+          <p>
+            My goal is to improve my technical knowledge, develop
+            practical projects, and build a successful career in the
+            technology field.
+          </p>
+          <a href="#contact" class="btn primary-btn">Let's Connect</a>
+        </div>
+
+        <div class="about-details">
+          <div class="detail-card">
+            <span>👩‍🎓</span>
+            <h3>Student</h3>
+            <p>Always Learning</p>
+          </div>
+          <div class="detail-card">
+            <span>💻</span>
+            <h3>Technology</h3>
+            <p>Interested In IT</p>
+          </div>
+          <div class="detail-card">
+            <span>🎯</span>
+            <h3>Goal</h3>
+            <p>Career Growth</p>
+          </div>
+          <div class="detail-card">
+            <span>🌱</span>
+            <h3>Growth</h3>
+            <p>Learning New Skills</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p>MY TECHNICAL KNOWLEDGE</p>
+          <h2>My <span>Skills</span></h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-info">
+              <span>HTML</span><span>85%</span>
+            </div>
+            <div class="skill-bar"><div style="--level:85%"></div></div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-info">
+              <span>CSS</span><span>75%</span>
+            </div>
+            <div class="skill-bar"><div style="--level:75%"></div></div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-info">
+              <span>JavaScript</span><span>65%</span>
+            </div>
+            <div class="skill-bar"><div style="--level:65%"></div></div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-info">
+              <span>Python</span><span>60%</span>
+            </div>
+            <div class="skill-bar"><div style="--level:60%"></div></div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-info">
+              <span>Communication</span><span>80%</span>
+            </div>
+            <div class="skill-bar"><div style="--level:80%"></div></div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-info">
+              <span>Problem Solving</span><span>70%</span>
+            </div>
+            <div class="skill-bar"><div style="--level:70%"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section container">
+      <div class="section-heading reveal">
+        <p>MY ACADEMIC BACKGROUND</p>
+        <h2>My <span>Education</span></h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="year">Present</span>
+            <h3>College Education</h3>
+            <p>Undergraduate Student</p>
+            <p>College Name: Add Your College Name</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="year">Previous</span>
+            <h3>Higher Secondary Education</h3>
+            <p>School Name: Add Your School Name</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="year">Previous</span>
+            <h3>Secondary Education</h3>
+            <p>School Name: Add Your School Name</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p>WHAT I HAVE CREATED</p>
+          <h2>My <span>Projects</span></h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="project-icon">🌐</div>
+            <h3>Personal Portfolio</h3>
+            <p>
+              A responsive personal portfolio website created using
+              HTML, CSS, and JavaScript.
+            </p>
+            <div class="tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-icon">🤖</div>
+            <h3>AI Prompt Generator</h3>
+            <p>
+              A simple application that helps students create
+              structured and effective AI prompts.
+            </p>
+            <div class="tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-icon">📚</div>
+            <h3>Student Study Planner</h3>
+            <p>
+              A study planning application designed to organize
+              learning activities and daily tasks.
+            </p>
+            <div class="tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section container">
+      <div class="section-heading reveal">
+        <p>MY ACHIEVEMENTS</p>
+        <h2>My <span>Certifications</span></h2>
+      </div>
+
+      <div class="certificate-grid">
+        <div class="certificate-card reveal">
+          <div class="certificate-icon">🏆</div>
+          <h3>Web Development</h3>
+          <p>Add your course or institution name</p>
+        </div>
+
+        <div class="certificate-card reveal">
+          <div class="certificate-icon">🎓</div>
+          <h3>Python Programming</h3>
+          <p>Add your course or institution name</p>
+        </div>
+
+        <div class="certificate-card reveal">
+          <div class="certificate-icon">⭐</div>
+          <h3>AI & Prompt Engineering</h3>
+          <p>Add your course or institution name</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p>LET'S TALK</p>
+          <h2>Contact <span>Me</span></h2>
+        </div>
+
+        <div class="contact-wrapper">
+          <div class="contact-info reveal">
+            <h3>Let's Connect!</h3>
+            <p>
+              Have a question or an opportunity? Feel free to send
+              me a message using the form.
+            </p>
+            <p>📧 Add your email address</p>
+            <p>📍 Tamil Nadu, India</p>
+          </div>
+
+          <form id="contactForm" class="contact-form reveal">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <input type="text" id="subject" placeholder="Subject" required>
+            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn primary-btn">Send Message</button>
+            <p id="formMessage" class="form-message" aria-live="polite"></p>
+            <small>This demo form validates your details but does not send an email.</small>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <a href="#home" class="logo">Archana<span>.</span></a>
+      <p>© <span id="year"></span> A. Archana Devi. All Rights Reserved.</p>
+      <a href="#home" class="back-top">↑ Back to Top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
